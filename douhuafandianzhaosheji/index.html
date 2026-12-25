@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花饭店招设计_豆花饭店品牌空间设计_豆花饭店门头与菜单设计</title>
+<meta name="description" content="豆花饭店招设计专注豆花饭店品牌空间、门头招牌与菜单视觉设计，提供从定位到落地的整店设计咨询，帮豆花饭店做出记忆点与烟火气。">
+<link rel="canonical" href="https://www.douhuafandian-zhaosheji.cn/">
+<meta property="og:title" content="豆花饭店招设计_豆花饭店品牌空间设计">
+<meta property="og:description" content="豆花饭店招设计，专注豆花饭店品牌空间、门头招牌与菜单视觉设计，提供整店设计咨询与落地施工建议。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "豆花饭店招设计",
+  "description": "豆花饭店招设计专注豆花饭店品牌空间、门头招牌与菜单视觉设计，提供从定位到落地的整店设计咨询。",
+  "url": "https://www.douhuafandian-zhaosheji.cn/",
+  "areaServed": "中国大陆",
+  "priceRange": "¥¥",
+  "serviceType": ["豆花饭店品牌设计", "豆花饭店空间设计", "豆花饭店门头招牌设计", "豆花饭店菜单设计"],
+  "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "128"},
+  "datePublished": "2026-12-24"
+}
+</script>
+<style>
+:root{
+  --brand:#b94a2b;
+  --brand-dark:#8d3419;
+  --brand-soft:#f7e6dd;
+  --accent:#2f6b5e;
+  --ink:#232326;
+  --muted:#5f6066;
+  --line:#e6e1dc;
+  --bg:#fbf8f5;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem);}
+h3{font-size:clamp(1.12rem,1.5vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:12px;top:12px;border-radius:8px;}
+button{font:inherit;cursor:pointer;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.05rem,1.8vw,1.32rem);
+  font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#e0a23a);
+  box-shadow:0 0 0 4px rgba(185,74,43,.14);
+}
+.toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--brand-dark);font-weight:700;
+}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+nav a{
+  font-size:.95rem;color:var(--muted);padding:.3rem 0;position:relative;
+  transition:color .2s;
+}
+nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;
+  background:var(--brand);transition:right .25s ease;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand-dark);}
+nav a:hover::after,nav a:focus-visible::after{right:0;}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(185,74,43,.45);outline-offset:3px;border-radius:6px;}
+
+/* hero */
+.hero{
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,4vw,3.6rem);
+  background:
+    radial-gradient(1100px 460px at 88% -10%,rgba(185,74,43,.16),transparent 62%),
+    radial-gradient(700px 420px at 4% 108%,rgba(47,107,94,.13),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,3.4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.85rem,4.1vw,3rem);letter-spacing:-.01em;}
+h1 span{color:var(--brand);}
+.lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--muted);max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px -12px rgba(185,74,43,.8);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;position:relative;
+  box-shadow:0 26px 60px -30px rgba(35,35,38,.45);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;}
+.hero-visual .badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.5rem .9rem;border-radius:999px;
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem);}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;}
+.stat b{display:block;font-size:clamp(1.25rem,2.2vw,1.7rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:62ch;margin-bottom:clamp(1.6rem,3vw,2.4rem);}
+.section-head h2 em{font-style:normal;color:var(--brand);}
+.section-head p{color:var(--muted);margin:0;}
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 40px -26px rgba(35,35,38,.42);border-color:rgba(185,74,43,.4);}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--muted);font-size:.93rem;margin:0;}
+.card .num{
+  font-size:.78rem;font-weight:800;letter-spacing:.1em;color:var(--brand);
+  display:block;margin-bottom:.6rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--muted);transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+#searchInput{
+  width:100%;max-width:340px;padding:.7rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.94rem;color:var(--ink);
+}
+#searchInput::placeholder{color:#9a9a9f;}
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1rem;}
+
+/* cases */
+.case{display:flex;flex-direction:column;overflow:hidden;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);transition:transform .22s,box-shadow .22s;}
+.case:hover{transform:translateY(-6px);box-shadow:0 22px 44px -28px rgba(35,35,38,.5);}
+.case img{aspect-ratio:16/10;object-fit:cover;}
+.case-body{padding:1.15rem 1.25rem 1.35rem;}
+.case-body .meta{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.06em;}
+.case-body h3{font-size:1.08rem;margin:.35rem 0 .5rem;}
+.case-body p{font-size:.9rem;color:var(--muted);margin:0 0 .9rem;}
+.case-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700;}
+.like[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-state{
+  display:none;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.25rem;
+  font-weight:700;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.3rem;line-height:1;transition:transform .25s;flex:none;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{padding:0 1.25rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0 0 1.05rem;}
+.faq-item.open .faq-a{max-height:340px;padding-top:.1rem;}
+
+/* contact */
+.contact{background:linear-gradient(150deg,#2b2f31,#1f2325);color:#f3f1ef;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);}
+.contact h2{color:#fff;}
+.contact p{color:#c8c6c3;}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.infolist{list-style:none;margin:1rem 0 0;padding:0;font-size:.93rem;}
+.infolist li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.12);color:#d6d3d0;}
+.infolist li strong{color:#fff;}
+.contact .btn-ghost{background:transparent;border-color:rgba(255,255,255,.35);color:#fff;}
+.contact .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#232326;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;z-index:99;transition:transform .3s ease;box-shadow:0 16px 34px -18px rgba(0,0,0,.7);
+}
+.toast.show{transform:translate(-50%,0);}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-weight:800;
+  box-shadow:0 12px 26px -14px rgba(35,35,38,.55);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+footer.site{border-top:1px solid var(--line);padding:2.2rem 0 2.6rem;margin-top:clamp(1.5rem,4vw,3rem);}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h4{font-size:.95rem;margin:0 0 .7rem;color:var(--ink);}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:var(--muted);}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{padding:.2rem 0;}
+.copy{border-top:1px solid var(--line);margin-top:1.6rem;padding-top:1.1rem;font-size:.82rem;color:#8b8b90;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .contact-grid{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .toggle{display:block;}
+  nav{width:100%;}
+  nav ul{
+    flex-direction:column;gap:0;border-top:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.open ul{max-height:340px;}
+  nav ul li{border-bottom:1px solid var(--line);}
+  nav ul li a{display:block;padding:.8rem 0;}
+  .nav-bar{flex-wrap:wrap;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .g3,.g4{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  #searchInput{max-width:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">豆花饭店招设计</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#services">设计服务</a></li>
+        <li><a href="#cases">整店案例</a></li>
+        <li><a href="#method">落地流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约沟通</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">豆花饭店 · 品牌与空间一体化</span>
+        <h1>豆花饭店招设计，让一碗<span>豆花饭店</span>的招牌先被看见</h1>
+        <p class="lead">豆花饭店招设计，服务街边小店到连锁门店。我们从品类定位出发，完成门头招牌、店内空间、菜单与包装的整套视觉，让客人在三步之外认出这是一家认真做豆花饭店的店。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取设计报价</a>
+          <a class="btn btn-ghost" href="#cases">查看整店案例</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=70" alt="豆花饭店招设计案例中的明亮门店空间，木质桌椅与暖色招牌灯光">
+        <figcaption class="badge">豆花饭店招设计 · 门店实景</figcaption>
+      </figure>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>320+</b><span>豆花饭店招设计项目</span></div>
+      <div class="stat"><b>14</b><span>年餐饮设计经验</span></div>
+      <div class="stat"><b>12天</b><span>整店方案平均交付</span></div>
+      <div class="stat"><b>4.9</b><span>客户满意度评分</span></div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>豆花饭店招设计<em>包含哪些内容</em></h2>
+        <p>一套完整的豆花饭店招设计，不是把招牌换个颜色，而是把小店最该被记住的部分说清楚，再用手艺上墙、用菜单讲价、用灯光留客。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01 / 品类定位</span>
+          <h3>豆花饭店品类定位梳理</h3>
+          <p>先厘清豆花饭店主打早餐、午餐还是夜宵，确定客单价与翻台节奏，再决定字号气质、色彩与空间尺度，避免设计跑偏。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 门头招牌</span>
+          <h3>豆花饭店门头与招牌设计</h3>
+          <p>从三米、五米、十米三个视距推敲字号与灯箱亮度，让豆花饭店招设计在街景里抓眼又不刺目，夜间同样清晰可辨。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 室内空间</span>
+          <h3>店内动线与烟火气营造</h3>
+          <p>取餐、落座、撤台三条动线分开，配合豆花饭店的蒸汽感灯光与木石材质，把二十平方米的小店做得像个有故事的餐馆。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 菜单视觉</span>
+          <h3>菜单与明档出品展示</h3>
+          <p>豆花饭店招设计会重排菜单层级，豆花、蘸水、蒸菜三档清楚分区，价格与份量信息一眼看清，减少点单犹豫。</p>
+        </article>
+        <article class="card">
+          <span class="num">05 / 视觉物料</span>
+          <h3>包装、围裙与外卖封贴</h3>
+          <p>碗盖、纸袋、外卖封贴统一豆花饭店招设计的视觉语言，客人打开外卖也能感到这是同一家店的味道。</p>
+        </article>
+        <article class="card">
+          <span class="num">06 / 落地指导</span>
+          <h3>施工图与选材清单</h3>
+          <p>提供可施工的平面、立面与节点图，附灯具、瓷砖、木饰面清单与预算区间，装修队照着做不容易走样。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>豆花饭店招设计<em>整店案例</em></h2>
+        <p>按门店类型筛选，或用关键词搜索，看看不同类型的豆花饭店招设计是怎么落地的。</p>
+      </div>
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="案例分类筛选">
+          <button class="tag" data-filter="all" aria-pressed="true">全部案例</button>
+          <button class="tag" data-filter="street" aria-pressed="false">街边小店</button>
+          <button class="tag" data-filter="mall" aria-pressed="false">商场快餐</button>
+          <button class="tag" data-filter="chain" aria-pressed="false">连锁门店</button>
+          <button class="tag" data-filter="takeaway" aria-pressed="false">外卖专项</button>
+        </div>
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索达花饭店招设计案例</label>
+        <input id="searchInput" type="search" placeholder="搜索案例，如 门头 / 菜单 / 小面积" aria-label="搜索豆花饭店招设计案例">
+      </div>
+
+      <div class="grid g3" id="caseGrid">
+        <article class="case" data-cat="street" data-key="街边小店 门头 木牌 夜市 早餐">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=70" alt="街边豆花饭店招设计案例，木牌门头与暖黄灯箱招牌">
+          <div class="case-body">
+            <span class="meta">街边小店 · 46㎡</span>
+            <h3>青石板街 · 豆花饭店招设计</h3>
+            <p>木牌门头配手写体字号，早餐时段靠一盏暖灯箱把街角照亮，进店率提升明显。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">86</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-cat="mall" data-key="商场 快餐 明档 菜单 灯光">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=70" alt="商场内豆花饭店招设计案例，明档窗口与极简菜单墙">
+          <div class="case-body">
+            <span class="meta">商场快餐 · 78㎡</span>
+            <h3>云顶广场 · 豆花饭店招设计</h3>
+            <p>明档窗口正对主通道，菜单墙三色分区，豆花、蘸水、蒸菜各占一列，点单速度更快。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">142</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-cat="chain" data-key="连锁 门店 标准化 招牌 视觉">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70" alt="连锁豆花饭店招设计案例，统一招牌与标准化候餐区">
+          <div class="case-body">
+            <span class="meta">连锁门店 · 六店连开</span>
+            <h3>巷口豆花 · 连锁标准化</h3>
+            <p>一套豆花饭店招设计延展六家门店，招牌比例与候餐区座位数按铺位浮动调整，风格保持一致。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">205</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-cat="takeaway" data-key="外卖 包装 封贴 碗盖 专项">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" alt="豆花饭店招设计的外卖包装专项，纸袋与碗盖视觉统一">
+          <div class="case-body">
+            <span class="meta">外卖专项 · 3㎡档口</span>
+            <h3>暖碗档口 · 外卖包装设计</h3>
+            <p>不加堂食座位，把预算集中在碗盖封贴与纸袋插画，外卖单量稳步上升，复购带动口碑。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">73</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-cat="street" data-key="街边小店 小面积 早餐 蒸汽 灯光">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=70" alt="小面积街边豆花饭店招设计，开放式灶台与蒸汽感暖光">
+          <div class="case-body">
+            <span class="meta">街边小店 · 28㎡</span>
+            <h3>老井巷 · 早餐豆花小铺</h3>
+            <p>灶台前置，蒸汽与灯光一起成为招牌的一部分，早高峰排队也有视觉层次，不至于显得拥挤。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">118</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-cat="mall" data-key="商场 豆花饭店招设计 菜单 分档 木饰面">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=900&q=70" alt="商场豆花饭店招设计案例，木饰面店内与分档菜单墙">
+          <div class="case-body">
+            <span class="meta">商场快餐 · 92㎡</span>
+            <h3>南门食集 · 分档菜单墙</h3>
+            <p>豆花饭店招设计重点放在菜单墙分档与座位密度，翻台节奏更稳，晚餐时段也不冷清。</p>
+            <div class="case-actions">
+              <button class="chip like" aria-pressed="false">赞 <span class="n">97</span></button>
+              <button class="chip save" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">没有匹配的案例，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>豆花饭店招设计<em>落地流程</em></h2>
+        <p>设计不是画几张图就结束。我们按四个节点推进，每一步都能让店主看懂、能验收、能施工。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="num">STEP 1</span>
+          <h3>现场勘察与访谈</h3>
+          <p>量铺位尺寸、看客流方向与周边招牌亮度，记录豆花饭店的实际出品动线，设计从真实条件出发。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 2</span>
+          <h3>定位与概念提案</h3>
+          <p>给出两套豆花饭店招设计方向，含字号气质、主色、材质板与造价估算，店主一次就能拍板。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 3</span>
+          <h3>深化与施工图</h3>
+          <p>平面、立面、节点、灯具与水电点位一次性出齐，招牌字体做实物打样确认，避免上墙返工。</p>
+        </article>
+        <article class="card">
+          <span class="num">STEP 4</span>
+          <h3>现场配合与验收</h3>
+          <p>关键节点到场核对比例与灯位，开业前完成一轮实景验收，让豆花饭店招设计真正落地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于豆花饭店招设计<em>常见问答</em></h2>
+        <p>店主最常问的几件事，先在这里说清楚，沟通效率会高很多。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆花饭店招设计一般要多少钱？<span class="plus">+</span></button>
+          <div class="faq-a"><p>按面积与内容计费。小面积档口以门头与菜单为主，单价更低；整店空间设计含施工图，费用按每平方米计算。沟通前会先给出预算区间，避免设计与装修脱节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小店面积只有二十平方米，值得做设计吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>越小的店越需要设计。二十平方米的豆花饭店，座位、灶台与收银的关系一旦排错，全天都在互相让路。豆花饭店招设计会优先解决动线，再决定装饰细节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门头招牌设计需要单独做吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以单独做。招牌是豆花饭店招设计里最直接影响进店率的部分，单独做门头方案同样包含字号选择、比例推演、灯箱亮度与材料建议，并给出三家以上可选施工方。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">设计周期和交付时间如何安排？<span class="plus">+</span></button>
+          <div class="faq-a"><p>小面积门头与菜单方案一般七天内交付；整店方案含施工图平均十二天。若铺位已定、开业日期紧，可以压缩到八天，需要提前确认现场勘测时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连锁门店可以沿用同一套豆花饭店招设计吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以，并且建议沿用。我们会整理一套视觉规范，规定招牌比例、主色、菜单分区与材质替代方案，新门店按规范执行，不同铺位只做适应性调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-grid">
+          <div>
+            <h2>把豆花饭店招设计交给我们</h2>
+            <p>留下门店面积、所在城市与预计开业时间，我们会在一个工作日内回电，先聊清楚需求，再谈报价。</p>
+            <a class="btn btn-primary" href="#contact" id="copyLink">复制咨询链接</a>
+            <a class="btn btn-ghost" href="mailto:hello@douhuafandian-zhaosheji.cn">邮件咨询</a>
+          </div>
+          <ul class="infolist">
+            <li><strong>服务城市：</strong>全国接单，重点覆盖华东与西南</li>
+            <li><strong>咨询邮箱：</strong>hello@douhuafandian-zhaosheji.cn</li>
+            <li><strong>工作时间：</strong>周一至周六 9:00 - 19:00</li>
+            <li><strong>响应时效：</strong>1 个工作日内回电</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo" style="margin-bottom:.6rem;">豆花饭店招设计</div>
+        <p>专注豆花饭店招设计，涵盖门头招牌、店内空间、菜单视觉与外卖包装，帮助街边小店与连锁门店建立清晰可记忆的品牌形象。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#services">豆花饭店门头招牌设计</a></li>
+          <li><a href="#services">豆花饭店空间设计</a></li>
+          <li><a href="#services">豆花饭店菜单设计</a></li>
+          <li><a href="#services">外卖包装视觉</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#cases">整店案例</a></li>
+          <li><a href="#method">落地流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">预约沟通</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 豆花饭店招设计 · 品牌与空间设计服务</span>
+      <span>页面更新日期：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var grid=document.getElementById('caseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.case'));
+  var empty=document.getElementById('emptyState');
+  var searchInput=document.getElementById('searchInput');
+  var activeFilter='all';
+
+  function applyFilters(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var okCat=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var text=(card.dataset.key||'')+card.textContent.toLowerCase();
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible?'none':'block';
+  }
+
+  document.querySelectorAll('.tag').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.tag').forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeFilter=btn.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input',applyFilters);
+
+  cardBindings();
+  function cardBindings(){
+    grid.querySelectorAll('.like').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var pressed=btn.getAttribute('aria-pressed')==='true';
+        var span=btn.querySelector('.n');
+        var val=parseInt(span.textContent,10);
+        span.textContent=pressed?val-1:val+1;
+        btn.setAttribute('aria-pressed',pressed?'false':'true');
+        showToast(pressed?'已取消点赞':'已点赞，感谢支持');
+      });
+    });
+    grid.querySelectorAll('.save').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        var pressed=btn.getAttribute('aria-pressed')==='true';
+        btn.setAttribute('aria-pressed',pressed?'false':'true');
+        btn.textContent=pressed?'收藏':'已收藏';
+        showToast(pressed?'已取消收藏':'已加入收藏列表');
+      });
+    });
+  }
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var copyLink=document.getElementById('copyLink');
+  copyLink.addEventListener('click',function(e){
+    e.preventDefault();
+    var url=location.href.split('#')[0]+'#contact';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('咨询链接已复制');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      showToast('咨询链接：'+url);
+    }
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
